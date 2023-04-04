@@ -1,4 +1,4 @@
-### [ItemBuilder](https://hapyl.github.io/javadocs/eterna/me/hapyl/spigotutils/module/inventory/ItemStackBuilder.html)
+### [JavaDocs](https://hapyl.github.io/javadocs/eterna/me/hapyl/spigotutils/module/inventory/ItemStackBuilder.html)
 
 * Create Item Builder:
 
