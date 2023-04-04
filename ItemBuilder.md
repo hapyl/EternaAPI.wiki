@@ -1,18 +1,20 @@
-### [JavaDocs](https://hapyl.github.io/javadocs/eterna/me/hapyl/spigotutils/module/inventory/ItemStackBuilder.html)
+### Read JavaDocs [here](https://hapyl.github.io/javadocs/eterna/me/hapyl/spigotutils/module/inventory/ItemStackBuilder.html).
 
-* Create Item Builder:
+## Examples of how to use this module:
+
+### Create Item Builder:
 
 ```java
 new ItemBuilder(Material.DIAMOND).build();
 ```
 
-<center>or</center>
+or use static method:
 
 ```java
 ItemBuilder.of(Material.DIAMOND).build();
 ```
 
-* Add name or lore to an item:
+### Add name or lore to an item:
 
 ```java
 ItemBuilder.of(Material.DIAMOND)
@@ -21,7 +23,10 @@ ItemBuilder.of(Material.DIAMOND)
         .build();
 ```
 
-* Add click events to an item:
+Both name and lore supports '&' as color char.
+> Name color defaults to GREEN (&a) and lore to GRAY (&7)
+
+### Add click events to an item:
 
 > In order for click events to work, an item must have unique ID. These items should also be a constant.
 
