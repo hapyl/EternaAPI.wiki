@@ -1,4 +1,4 @@
-### Read JavaDocs [here](https://hapyl.github.io/javadocs/eterna/me/hapyl/spigotutils/module/command/SimpleCommand.html).
+### Read JavaDocs [here](https://hapyl.github.io/javadocs/eternaapi/me/hapyl/spigotutils/module/command/SimpleCommand.html).
 
 ## Examples of how to use this module:
 
