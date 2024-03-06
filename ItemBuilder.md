@@ -1,4 +1,4 @@
-### Read JavaDocs [here](https://hapyl.github.io/javadocs/eterna/me/hapyl/spigotutils/module/inventory/ItemStackBuilder.html).
+### Read JavaDocs [here](https://hapyl.github.io/javadocs/eternaapi/me/hapyl/spigotutils/module/inventory/ItemStackBuilder.html).
 
 ## Examples of how to use this module:
 
