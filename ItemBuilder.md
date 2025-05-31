@@ -1,4 +1,5 @@
-### Read JavaDocs [here](https://hapyl.github.io/javadocs/eternaapi/me/hapyl/spigotutils/module/inventory/ItemBuilder.html).
+# ItemBuilder
+> A powerful ItemStack creator.
 
 ## Examples of how to use this module:
 
@@ -6,12 +7,6 @@
 
 ```java
 new ItemBuilder(Material.DIAMOND).build();
-```
-
-or use static method:
-
-```java
-ItemBuilder.of(Material.DIAMOND).build();
 ```
 
 ### Add name or lore to an item:
