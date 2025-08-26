@@ -1,25 +1,40 @@
 # ItemBuilder
-> A powerful ItemStack creator.
+*A powerful item stack creator, with click support.*
 
-## Examples of how to use this module:
+---
 
-### Create Item Builder:
+### Basic Item Creation
 
 ```java
+// Create a basic diamond
 new ItemBuilder(Material.DIAMOND).build();
 ```
 
-### Add name or lore to an item:
 
 ```java
-ItemBuilder.of(Material.DIAMOND)
-        .name("Diamond")
-        .lore("A shiny rock")
+// Create a fancier diamond
+new ItemBuilder(Material.DIAMOND)
+        .setName("Fancy Diamond")
+        .addLore("A shiny rock.")
         .build();
 ```
 
-Both name and lore supports '&' as color char.
-> Name color defaults to GREEN (&a) and lore to GRAY (&7)
+> [!TIP]
+> You can use '&' as an alternative color code character.
+
+```java
+// Create an emerald with green name
+new ItemBuilder(Material.EMERALD)
+        .setName("&aEmerald")
+        .addLore("A green emerald!")
+        .build();
+```
+
+> [!NOTE]
+> The default name color is `ChatColor.DARK_GREEN`, while the default color for lore is `ChatColor.GRAY`.
+
+
+---
 
 ### Add click events to an item:
 
